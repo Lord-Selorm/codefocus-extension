@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Site Blocked - CodeFocus</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      text-align: center;
+      color: #2c3e50;
+      line-height: 1.6;
+    }
+    .container {
+      background-color: #f9f9f9;
+      border-radius: 8px;
+      padding: 30px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #e74c3c;
+      margin-bottom: 20px;
+    }
+    .blocked-url {
+      font-weight: bold;
+      color: #e74c3c;
+      word-break: break-all;
+      margin: 15px 0;
+      padding: 10px;
+      background: #fff;
+      border-radius: 4px;
+      border-left: 4px solid #e74c3c;
+    }
+    .button {
+      display: inline-block;
+      background-color: #3498db;
+      color: white;
+      padding: 10px 20px;
+      margin: 10px 5px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 14px;
+      transition: background-color 0.3s;
+    }
+    .button:hover {
+      background-color: #2980b9;
+    }
+    .button.secondary {
+      background-color: #95a5a6;
+    }
+    .button.secondary:hover {
+      background-color: #7f8c8d;
+    }
+    .icon {
+      font-size: 48px;
+      margin-bottom: 20px;
+      color: #e74c3c;
+    }
+    .message {
+      margin: 20px 0;
+      font-size: 16px;
+    }
+    .timer {
+      font-size: 24px;
+      font-weight: bold;
+      margin: 20px 0;
+      color: #2c3e50;
+    }
+    .motivation {
+      font-style: italic;
+      color: #7f8c8d;
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid #eee;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="icon">🚫</div>
+    <h1>Site Blocked</h1>
+    
+    <div class="message">
+      <p>This site is blocked by CodeFocus to help you stay focused.</p>
+      <div class="blocked-url" id="blockedDomain">example.com</div>
+    </div>
+    
+    <div class="timer" id="timer">--:--</div>
+    
+    <div class="actions">
+      <button class="button" id="goBack">Go Back</button>
+      <button class="button secondary" id="openOptions">Extension Settings</button>
+    </div>
+    
+    <div class="motivation" id="motivation">
+      "Stay focused, stay productive!"
+    </div>
+  </div>
+
+  <script src="blocked.js"></script>
+</body>
+</html>
